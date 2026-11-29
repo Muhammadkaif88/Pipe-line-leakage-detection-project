@@ -1,0 +1,6 @@
+# Ignore local working sketch duplicate and OS/IDE artifacts
+pipe_line_project.ino
+.DS_Store
+Thumbs.db
+*.tmp
+__pycache__/
